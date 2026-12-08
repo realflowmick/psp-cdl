@@ -21,6 +21,6 @@ psp-cdl-test-harness = { workspace = true }
 
 [dependency-groups]
 dev = [
-    "cryptography==50.0.1",
+    "cryptography==51.0.1",
     "rfc8785==0.1.4",
 ]
